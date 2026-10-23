@@ -145,8 +145,12 @@ esub-benchmark/
 │
 ├── 05_adam/                       # ADaM datasets and docs
 │   ├── datasets/                  # 5 ADaM XPT files
-│   ├── define.xml                 # ADaM metadata
-│   └── adrg.pdf                   # ADaM Reviewer's Guide
+│   ├── define.xml                 # ADaM metadata — the verbatim Pilot 01 spec (authoritative)
+│   ├── adrg.pdf                   # ADaM Reviewer's Guide
+│   ├── ADaM_Specifications.xlsx   # merged pilot-3 + pilot-6 convenience workbook
+│   │                              # (see merge_adam_specs.R) — NOT the Pilot 01 spec
+│   ├── ADaM_Specifications.md     # human-readable summary of the spec content
+│   └── merge_adam_specs.R         # script that produced the merged workbook
 │
 ├── 06_tlfs/                       # Tables, Listings, Figures
 │   ├── mock_templates/            # 6 mock shell templates
