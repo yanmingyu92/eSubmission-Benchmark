@@ -141,7 +141,7 @@ esub-benchmark/
 │   ├── define.xml                 # SDTM metadata
 │   ├── blankcrf.pdf               # Blank CRF
 │   ├── CDISCPilot01_SDRG.md       # SDTM Reviewer's Guide
-│   └── programs/                  # SDTM creation programs
+│   └── programs/                  # SDTM creation programs (11 templates, 4 _v2 debug fixtures)
 │
 ├── 05_adam/                       # ADaM datasets and docs
 │   ├── datasets/                  # 5 ADaM XPT files
@@ -153,7 +153,7 @@ esub-benchmark/
 │   └── merge_adam_specs.R         # script that produced the merged workbook
 │
 ├── 06_tlfs/                       # Tables, Listings, Figures
-│   ├── mock_templates/            # 6 mock shell templates
+│   ├── mock_templates/            # 33 mock shell templates (21 clean, 12 debug)
 │   └── outputs/                   # Real TLF outputs
 │       ├── pdf/                   # PDF outputs
 │       ├── rtf/                   # RTF outputs
